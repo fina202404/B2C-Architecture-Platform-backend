@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* === Directory Structure === */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* === Language & Module Settings === */
+    "target": "ES2020",
+    "module": "CommonJS",
+    "lib": ["ES2020"],
+    "types": ["node"],
+
+    /* === Output Settings (clean build) === */
+    "sourceMap": true,          // keep JS source maps for debugging
+    "declaration": false,       // no .d.ts files
+    "declarationMap": false,    // no .d.ts.map files
+
+    /* === Type Checking === */
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* === Interoperability === */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
